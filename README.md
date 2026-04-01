@@ -11,7 +11,7 @@ The game includes **random dice rolls**, **snakes**, **ladders**, and real-time 
 
 ---
 
-## 🎮 Game Features
+## 🎮 Prominent Game Features
 
 - 🎲 Random dice rolls (1–6)
 - 🧑 Player vs 🤖 Computer gameplay
